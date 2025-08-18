@@ -28,6 +28,8 @@ class AuthViewModel with ChangeNotifier {
   String? get error => _error;
   bool get isLoggedIn => _user != null;
 
+  get userStream => null;
+
   // Authentication Methods
   Future<bool> signIn(String email, String password) async {
     try {
